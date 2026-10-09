@@ -1,4 +1,7 @@
+**This repository is archived.** Active development continues at https://github.com/MECHANO3B-I-OLOGY/pyQCM; download the latest version from its Releases page. The version published in JOSS is tag b.1.2.6 found on [Zenodo](https://doi.org/10.5281/zenodo.12668677).
 
+---
+  
 # py-QCM-BraTaDio README
 
 ## View the JOSS publication of this software here!
